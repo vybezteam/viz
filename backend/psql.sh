@@ -1,0 +1,1 @@
+psql -h vizdev.c9gcuiem4hbe.us-east-2.rds.amazonaws.com -U postgres -d vizdev -p 5432
